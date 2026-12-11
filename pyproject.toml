@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.13.0"
 dependencies = [
   "amqpstorm==2.11.1",
-  "amqpstorm-flask==0.7.1",
+  "amqpstorm-flask==0.7.2",
   "aniso8601==10.0.1",
   "apscheduler==3.11.3",
   "authlib==1.9.1",

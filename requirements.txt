@@ -6,7 +6,7 @@ amqpstorm==2.11.1 \
     # via
     #   amqpstorm-flask
     #   ocr-service
-amqpstorm-flask==0.7.1 \
+amqpstorm-flask==0.7.2 \
     --hash=sha256:d0d1fdedfd8da090b976835a9cd0e20149fea05dcd16d79e550a307f8b17e2fa \
     --hash=sha256:ed87cf2b29c31d7a5a257efa1625db0b313bd004107f785efa1907321a46e02c
     # via ocr-service
