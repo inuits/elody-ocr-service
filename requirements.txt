@@ -16,7 +16,7 @@ aniso8601==10.0.1 \
     # via
     #   flask-restful
     #   ocr-service
-apscheduler==3.11.3 \
+apscheduler==3.11.4 \
     --hash=sha256:bbeb2ec02d23d3c06a6c07ed7f0f3939ada6680eb121fae809a69bb42c537a30 \
     --hash=sha256:cd2fcc9330039a81a5893472ad49facf23a6d5604cbe1d918c835c6de7834d5a
     # via
