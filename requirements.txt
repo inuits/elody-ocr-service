@@ -823,7 +823,7 @@ retry==0.9.2 \
     #   amqpstorm-flask
     #   ocr-service
     #   rabbitmq-pika-flask
-rpds-py==2026.9.1 \
+rpds-py==2026.12.2 \
     --hash=sha256:00ba2d8c7dd4ee537978ddf4b3fbd712bef2d8751603f7f3146b3f4287768e25 \
     --hash=sha256:028ad274ea951dac64491b5d1e65712a4aeabfdbdb9fccf797b57bd899b0c495 \
     --hash=sha256:068c37bba854ec2fe42f7365c640af11dd9895890ccbf2df5070d0c059bd7f96 \
